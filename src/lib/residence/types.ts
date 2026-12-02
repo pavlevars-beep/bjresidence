@@ -226,3 +226,27 @@ export interface ContractSettings {
   landlordId: string;
   updatedAt: string;
 }
+
+export type ExpenseCategory =
+  | "electricity"
+  | "water"
+  | "internet"
+  | "utilities"
+  | "cleaning"
+  | "maintenance"
+  | "supplies"
+  | "taxes"
+  | "other";
+
+/** An operating cost of the property (electricity bill, repairs, ...). cabinId null = whole property. */
+export interface Expense {
+  id: string;
+  date: string; // ISO date the cost was paid
+  category: ExpenseCategory;
+  amount: number;
+  currency: string; // "RSD" or "€"
+  cabinId: string | null;
+  note: string;
+  createdAt: string;
+  updatedAt: string;
+}

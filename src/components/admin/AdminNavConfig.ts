@@ -35,6 +35,7 @@ export const ADMIN_NAV_GROUPS: AdminNavGroup[] = [
       { href: "/admin/residence/residents", label: "Gosti" },
       { href: "/admin/residence/payments", label: "Uplate" },
       { href: "/admin/residence/deposits", label: "Depoziti" },
+      { href: "/admin/residence/expenses", label: "Troškovi" },
       { href: "/admin/residence/reservations", label: "Rezervacije" },
       { href: "/admin/residence/upcoming", label: "Predstojeće odluke" },
       { href: "/admin/residence/documents", label: "Dokumenta" },
