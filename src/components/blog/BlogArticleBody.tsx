@@ -165,9 +165,9 @@ function ExpoVolunteerCta() {
   return (
     <div className="my-6 flex flex-col items-start gap-4 rounded-3xl bg-olive-dark p-6 text-cream sm:flex-row sm:items-center sm:justify-between">
       <div>
-        <p className="text-sm font-semibold uppercase tracking-wide text-wood">EXPO 2027 volunteers · 10% off</p>
+        <p className="text-sm font-semibold uppercase tracking-wide text-wood">EXPO 2027 volunteers · €225 a month</p>
         <p className="mt-1 max-w-md text-base text-cream/85">
-          €225 a month instead of €250, all-inclusive, with your own cabin. Send an inquiry with your volunteering dates.
+          €225 a month instead of €260 when you stay for the whole EXPO, all-inclusive, with your own cabin. Send an inquiry with your volunteering dates.
         </p>
       </div>
       <LinkButton href="/expo-2027#inquiry" variant="secondary" className="shrink-0">

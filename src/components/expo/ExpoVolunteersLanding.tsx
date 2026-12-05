@@ -81,7 +81,7 @@ export function ExpoVolunteersLanding() {
               className="object-cover"
             />
             <span className="absolute left-4 top-4 rounded-full bg-wood px-4 py-1.5 text-sm font-semibold text-cream shadow-soft">
-              −{EXPO_OFFER.discountPercent}% · EXPO 2027
+              −{EXPO_OFFER.monthlySaving} € · EXPO 2027
             </span>
           </div>
         </Container>

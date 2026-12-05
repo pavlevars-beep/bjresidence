@@ -37,12 +37,12 @@ export interface BlogPost {
 export const blogPosts: BlogPost[] = [
   {
     slug: "expo-2027-volunteer-accommodation-belgrade",
-    seoTitle: "EXPO 2027 Volunteer Accommodation in Belgrade | 10% Off at BJ Residence",
+    seoTitle: "EXPO 2027 Volunteer Accommodation in Belgrade | €225 a Month at BJ Residence",
     title: "Accommodation for EXPO 2027 Volunteers in Belgrade: What to Know Before You Arrive",
     description:
-      "Volunteering at EXPO 2027 in Belgrade? What the Expo Playmakers programme asks of you, why housing is on you, how to plan the commute to Surčin, and a 10% volunteer discount at BJ Residence.",
+      "Volunteering at EXPO 2027 in Belgrade? What the Expo Playmakers programme asks of you, why housing is on you, how to plan the commute to Surčin, and a €225-a-month volunteer offer at BJ Residence.",
     excerpt:
-      "Thousands of people are applying to volunteer at EXPO 2027 — and as far as official announcements go, housing isn't part of the deal. Here's how to plan your stay in Belgrade, plus our volunteer offer: €225 a month instead of €250.",
+      "Thousands of people are applying to volunteer at EXPO 2027 — and as far as official announcements go, housing isn't part of the deal. Here's how to plan your stay in Belgrade, plus our volunteer offer: €225 a month instead of €260 if you stay for the whole EXPO.",
     category: "EXPO 2027",
     coverImage: "/images/gallery/kabina2.webp",
     publishedAt: "2026-12-05",
@@ -108,22 +108,23 @@ export const blogPosts: BlogPost[] = [
         ],
       },
 
-      { type: "h2", text: "Our Offer for EXPO 2027 Volunteers: 10% Off" },
+      { type: "h2", text: "Our Offer for EXPO 2027 Volunteers: €225 a Month for the Whole EXPO" },
       {
         type: "p",
         text:
-          "BJ Residence is a small place in the Braće Jerković neighbourhood of Belgrade with four private sleeping cabins, a shared kitchen, bathroom and living room. Our regular price is €250 a month with utilities, internet and cleaning of the shared areas included. For confirmed EXPO 2027 volunteers, it's €225 a month — 10% off.",
+          "BJ Residence is a small place in the Braće Jerković neighbourhood of Belgrade with four private sleeping cabins, a shared kitchen, bathroom and living room. Our regular price is €260 a month with utilities, internet and cleaning of the shared areas included. For confirmed EXPO 2027 volunteers who stay with us for the whole EXPO — from 15 May to 15 August 2027 — it's €225 a month, €35 less every month.",
       },
       {
         type: "table",
-        headers: ["", "Regular", "EXPO 2027 volunteers"],
+        headers: ["", "Regular", "EXPO 2027 volunteers, whole EXPO"],
         rows: [
-          ["Monthly price", "€250", "€225"],
+          ["Monthly price", "€260", "€225"],
+          ["Length of stay", "Monthly", "The whole EXPO, 15 May – 15 August 2027"],
           ["Utilities and internet", "Included", "Included"],
           ["Private sleeping cabin", "Yes", "Yes"],
           ["Registration of your stay", "Handled by us", "Handled by us"],
         ],
-        note: "To get the volunteer price, show your Expo Playmakers confirmation when you move in.",
+        note: "To get the volunteer price, show your Expo Playmakers confirmation when you move in. Shorter stays are at the regular €260 a month.",
       },
       {
         type: "p",
@@ -141,7 +142,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             q: "How long can I stay?",
-            a: "Stays are monthly. Tell us your expected volunteering period in the inquiry and we'll confirm what's available for those dates.",
+            a: "Stays are monthly. The €225 volunteer price is for staying the whole EXPO, 15 May – 15 August 2027; shorter stays are at the regular €260 a month. Tell us your expected volunteering period in the inquiry and we'll confirm what's available for those dates.",
           },
           {
             q: "Is the EXPO site within walking distance?",

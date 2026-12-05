@@ -228,8 +228,8 @@ export const sr = {
   },
   expoPromo: {
     eyebrow: "EXPO 2027",
-    title: "Volontiraš na EXPO 2027? 10% popusta na smeštaj",
-    text: "Potvrđeni EXPO 2027 volonteri plaćaju 225 € mesečno umesto 250 €, sve uključeno.",
+    title: "Volontiraš na EXPO 2027? Smeštaj za 225 € mesečno",
+    text: "Volonteri koji ostaju celo trajanje EXPO-a (15. maj – 15. avgust) plaćaju 225 € umesto 260 € mesečno, sve uključeno.",
     cta: "Pogledaj ponudu",
   },
   companies: {
@@ -580,8 +580,8 @@ export const en: Dictionary = {
   },
   expoPromo: {
     eyebrow: "EXPO 2027",
-    title: "Volunteering at EXPO 2027? 10% off your stay",
-    text: "Confirmed EXPO 2027 volunteers pay €225 a month instead of €250, all-inclusive.",
+    title: "Volunteering at EXPO 2027? Stay for €225 a month",
+    text: "Volunteers staying the whole EXPO (15 May – 15 August) pay €225 instead of €260 a month, all-inclusive.",
     cta: "See the offer",
   },
   companies: {
@@ -930,8 +930,8 @@ export const ru: Dictionary = {
   },
   expoPromo: {
     eyebrow: "EXPO 2027",
-    title: "Волонтёр EXPO 2027? Скидка 10% на жильё",
-    text: "Подтверждённые волонтёры EXPO 2027 платят 225 € в месяц вместо 250 €, всё включено.",
+    title: "Волонтёр EXPO 2027? Жильё за 225 € в месяц",
+    text: "Волонтёры, живущие у нас весь период EXPO (15 мая – 15 августа), платят 225 € вместо 260 € в месяц, всё включено.",
     cta: "Смотреть предложение",
   },
   companies: {

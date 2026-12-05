@@ -1,14 +1,15 @@
 /**
  * Copy for the /expo-2027 landing page (EXPO 2027 volunteer offer), in the
  * site's three languages. Prices here must match the offer agreed with the
- * owner: €250/month regular, 10% off for confirmed EXPO 2027 volunteers.
+ * owner: €260/month regular; €225/month for confirmed EXPO 2027 volunteers
+ * who stay for the whole EXPO (15 May – 15 August 2027).
  */
 import type { Locale } from "@/i18n/LanguageContext";
 
 export const EXPO_OFFER = {
-  regularPrice: 250,
+  regularPrice: 260,
   volunteerPrice: 225,
-  discountPercent: 10,
+  monthlySaving: 35,
   currency: "€",
 };
 
@@ -56,14 +57,14 @@ const sr: ExpoVolunteerCopy = {
   eyebrow: "EXPO 2027 · Volonteri",
   title: "Smeštaj za EXPO 2027 volontere u Beogradu",
   subtitle:
-    "Volontiraš na EXPO 2027 (15. maj – 15. avgust 2027)? U BJ Residence dobijaš svoju kabinu, miran prostor za odmor posle smene i 10% popusta na mesečnu cenu.",
-  priceLabel: "mesečno za volontere",
+    "Volontiraš na EXPO 2027 (15. maj – 15. avgust 2027)? U BJ Residence dobijaš svoju kabinu, miran prostor za odmor posle smene i cenu od 225 € mesečno umesto 260 € ako ostaješ celo trajanje EXPO-a.",
+  priceLabel: "mesečno, za boravak tokom celog EXPO-a",
   priceNote: "Sve uključeno: režije (struja, voda), internet i održavanje zajedničkih prostorija.",
   regularLabel: "redovna cena",
   ctaPrimary: "Pošalji upit",
   benefitsTitle: "Šta dobijaš kao EXPO volonter",
   benefits: [
-    { title: "10% popusta", text: "225 € mesečno umesto 250 € za potvrđene EXPO 2027 volontere — bez skrivenih troškova." },
+    { title: "225 € umesto 260 €", text: "Za volontere koji ostaju celo trajanje EXPO-a (15. maj – 15. avgust): 35 € manje svakog meseca, bez skrivenih troškova." },
     { title: "Svoja kabina", text: "Privatni prostor za spavanje, uz zajedničku kuhinju, kupatilo i dnevni boravak." },
     { title: "Useljenje prema rasporedu", text: "Datum useljenja dogovaramo prema tvom rasporedu volontiranja, ne obrnuto." },
     { title: "Prijava boravka", text: "Prijavu boravka (obavezna za strane državljane) sređujemo mi, kao i za sve goste." },
@@ -83,7 +84,7 @@ const sr: ExpoVolunteerCopy = {
   steps: [
     "Pošalji upit preko formulara ispod — besplatno je i ne obavezuje te.",
     "Javljamo ti se direktno sa dostupnošću za tvoj period.",
-    "Kad dobiješ potvrdu volontiranja, pokažeš je pri useljenju i važi ti cena od 225 €.",
+    "Kad dobiješ potvrdu volontiranja, pokažeš je pri useljenju — za boravak tokom celog EXPO-a cena je 225 € mesečno.",
   ],
   formTitle: "Upit za smeštaj tokom EXPO 2027",
   formSubtitle: "Popuni osnovne podatke — javljamo ti se u najkraćem roku.",
@@ -110,8 +111,8 @@ const sr: ExpoVolunteerCopy = {
   faqTitle: "Česta pitanja",
   faq: [
     {
-      q: "Ko ima pravo na popust?",
-      a: "Volonteri EXPO 2027 (Expo Playmakers). Pri useljenju pokažeš potvrdu da si izabran/a za volontera i važi ti cena od 225 € mesečno umesto 250 €.",
+      q: "Ko ima pravo na cenu od 225 €?",
+      a: "Volonteri EXPO 2027 (Expo Playmakers) koji kod nas borave celo trajanje EXPO-a, od 15. maja do 15. avgusta 2027. Pri useljenju pokažeš potvrdu volontiranja. Za kraći boravak važi redovna cena od 260 € mesečno.",
     },
     {
       q: "Da li obezbeđuje EXPO smeštaj volonterima?",
@@ -119,7 +120,7 @@ const sr: ExpoVolunteerCopy = {
     },
     {
       q: "Mogu li da se prijavim pre nego što dobijem potvrdu?",
-      a: "Možeš. Pošalji upit već sada da bismo znali za tvoj period — popust važi kad pokažeš potvrdu volontiranja.",
+      a: "Možeš. Pošalji upit već sada da bismo znali za tvoj period — cena od 225 € važi kad pokažeš potvrdu volontiranja i ostaješ celo trajanje EXPO-a.",
     },
     {
       q: "Šta je uključeno u cenu?",
@@ -133,14 +134,14 @@ const en: ExpoVolunteerCopy = {
   eyebrow: "EXPO 2027 · Volunteers",
   title: "Accommodation for EXPO 2027 volunteers in Belgrade",
   subtitle:
-    "Volunteering at EXPO 2027 (15 May – 15 August 2027)? At BJ Residence you get your own cabin, a quiet place to rest after your shifts and 10% off the monthly price.",
-  priceLabel: "per month for volunteers",
+    "Volunteering at EXPO 2027 (15 May – 15 August 2027)? At BJ Residence you get your own cabin, a quiet place to rest after your shifts and €225 a month instead of €260 if you stay for the whole EXPO.",
+  priceLabel: "per month, staying the whole EXPO",
   priceNote: "All-inclusive: utilities (electricity, water), internet and cleaning of the shared areas.",
   regularLabel: "regular price",
   ctaPrimary: "Send an inquiry",
   benefitsTitle: "What you get as an EXPO volunteer",
   benefits: [
-    { title: "10% off", text: "€225 a month instead of €250 for confirmed EXPO 2027 volunteers — no hidden costs." },
+    { title: "€225 instead of €260", text: "For volunteers staying the whole EXPO (15 May – 15 August): €35 less every month, no hidden costs." },
     { title: "Your own cabin", text: "A private sleeping space, with a shared kitchen, bathroom and living room." },
     { title: "Move in around your schedule", text: "We set your move-in date around your volunteering schedule, not the other way round." },
     { title: "Residence registration", text: "We handle the police registration of your stay (mandatory for foreign nationals), as for every guest." },
@@ -160,7 +161,7 @@ const en: ExpoVolunteerCopy = {
   steps: [
     "Send an inquiry with the form below — it's free and doesn't commit you to anything.",
     "We get back to you directly with availability for your dates.",
-    "Once you have your volunteer confirmation, show it when you move in and you pay €225 a month.",
+    "Once you have your volunteer confirmation, show it when you move in — for a stay covering the whole EXPO you pay €225 a month.",
   ],
   formTitle: "Accommodation inquiry for EXPO 2027",
   formSubtitle: "Fill in the basics — we'll get back to you as soon as possible.",
@@ -187,8 +188,8 @@ const en: ExpoVolunteerCopy = {
   faqTitle: "Frequently asked questions",
   faq: [
     {
-      q: "Who gets the discount?",
-      a: "EXPO 2027 volunteers (Expo Playmakers). Show your volunteer confirmation when you move in and you pay €225 a month instead of €250.",
+      q: "Who gets the €225 price?",
+      a: "EXPO 2027 volunteers (Expo Playmakers) who stay with us for the whole EXPO, from 15 May to 15 August 2027. Show your volunteer confirmation when you move in. Shorter stays are at the regular price of €260 a month.",
     },
     {
       q: "Does EXPO provide accommodation for volunteers?",
@@ -196,7 +197,7 @@ const en: ExpoVolunteerCopy = {
     },
     {
       q: "Can I inquire before I'm confirmed?",
-      a: "Yes. Send an inquiry now so we know your dates — the discount applies once you show your volunteer confirmation.",
+      a: "Yes. Send an inquiry now so we know your dates — the €225 price applies once you show your volunteer confirmation and stay for the whole EXPO.",
     },
     {
       q: "What does the price include?",
@@ -210,14 +211,14 @@ const ru: ExpoVolunteerCopy = {
   eyebrow: "EXPO 2027 · Волонтёры",
   title: "Жильё для волонтёров EXPO 2027 в Белграде",
   subtitle:
-    "Вы волонтёр EXPO 2027 (15 мая – 15 августа 2027)? В BJ Residence у вас будет своя кабина, тихое место для отдыха после смены и скидка 10% на месячную цену.",
-  priceLabel: "в месяц для волонтёров",
+    "Вы волонтёр EXPO 2027 (15 мая – 15 августа 2027)? В BJ Residence у вас будет своя кабина, тихое место для отдыха после смены и цена 225 € в месяц вместо 260 €, если вы остаётесь на весь период EXPO.",
+  priceLabel: "в месяц при проживании весь период EXPO",
   priceNote: "Всё включено: коммунальные услуги (электричество, вода), интернет и уборка общих зон.",
   regularLabel: "обычная цена",
   ctaPrimary: "Отправить запрос",
   benefitsTitle: "Что вы получаете как волонтёр EXPO",
   benefits: [
-    { title: "Скидка 10%", text: "225 € в месяц вместо 250 € для подтверждённых волонтёров EXPO 2027 — без скрытых платежей." },
+    { title: "225 € вместо 260 €", text: "Для волонтёров, которые живут у нас весь период EXPO (15 мая – 15 августа): на 35 € меньше каждый месяц, без скрытых платежей." },
     { title: "Своя кабина", text: "Личное спальное место, общая кухня, ванная и гостиная." },
     { title: "Заселение по вашему графику", text: "Дату заселения согласуем с вашим графиком волонтёрства." },
     { title: "Регистрация проживания", text: "Регистрацию проживания (обязательна для иностранцев) оформляем мы, как и для всех гостей." },
@@ -237,7 +238,7 @@ const ru: ExpoVolunteerCopy = {
   steps: [
     "Отправьте запрос через форму ниже — это бесплатно и ни к чему не обязывает.",
     "Мы свяжемся с вами напрямую и сообщим о свободных местах на ваши даты.",
-    "Когда получите подтверждение волонтёрства, покажите его при заселении — и цена составит 225 €.",
+    "Когда получите подтверждение волонтёрства, покажите его при заселении — при проживании весь период EXPO цена составит 225 € в месяц.",
   ],
   formTitle: "Запрос на жильё во время EXPO 2027",
   formSubtitle: "Заполните основные данные — мы ответим как можно скорее.",
@@ -264,8 +265,8 @@ const ru: ExpoVolunteerCopy = {
   faqTitle: "Частые вопросы",
   faq: [
     {
-      q: "Кому положена скидка?",
-      a: "Волонтёрам EXPO 2027 (Expo Playmakers). Покажите подтверждение при заселении — и цена составит 225 € в месяц вместо 250 €.",
+      q: "Кому положена цена 225 €?",
+      a: "Волонтёрам EXPO 2027 (Expo Playmakers), которые живут у нас весь период EXPO, с 15 мая по 15 августа 2027. Покажите подтверждение волонтёрства при заселении. При более коротком проживании действует обычная цена 260 € в месяц.",
     },
     {
       q: "Предоставляет ли EXPO жильё волонтёрам?",
@@ -273,7 +274,7 @@ const ru: ExpoVolunteerCopy = {
     },
     {
       q: "Можно ли отправить запрос до подтверждения?",
-      a: "Да. Отправьте запрос уже сейчас, чтобы мы знали ваши даты — скидка действует, когда вы покажете подтверждение.",
+      a: "Да. Отправьте запрос уже сейчас, чтобы мы знали ваши даты — цена 225 € действует при подтверждении волонтёрства и проживании весь период EXPO.",
     },
     {
       q: "Что входит в цену?",

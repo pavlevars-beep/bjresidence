@@ -109,7 +109,7 @@ export function formatExpoVolunteerInquiry(payload: {
     line("Napomena", payload.note),
     line("Jezik stranice", payload.locale),
     "",
-    "Ponuda: 225 € mesečno (10% popusta) uz potvrdu volontiranja.",
+    "Ponuda: 225 € mesečno (umesto 260 €) ako ostaje celo trajanje EXPO-a (15.5–15.8.), uz potvrdu volontiranja.",
   ]
     .filter((l) => l !== null)
     .join("\n");
