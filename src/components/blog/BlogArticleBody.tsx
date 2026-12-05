@@ -115,6 +115,8 @@ export function BlogArticleBody({ sections }: { sections: BlogSection[] }) {
             return <BlogCta key={i} />;
           case "companyCta":
             return <CompanyQuoteCta key={i} />;
+          case "expoCta":
+            return <ExpoVolunteerCta key={i} />;
           case "sources":
             return (
               <div key={i} className="mt-10 border-t border-ink/10 pt-5">
@@ -156,5 +158,21 @@ export function BlogBackLink() {
     <Link href="/blog" className="text-sm font-medium text-olive-dark hover:underline">
       ← Back to the blog
     </Link>
+  );
+}
+
+function ExpoVolunteerCta() {
+  return (
+    <div className="my-6 flex flex-col items-start gap-4 rounded-3xl bg-olive-dark p-6 text-cream sm:flex-row sm:items-center sm:justify-between">
+      <div>
+        <p className="text-sm font-semibold uppercase tracking-wide text-wood">EXPO 2027 volunteers · 10% off</p>
+        <p className="mt-1 max-w-md text-base text-cream/85">
+          €225 a month instead of €250, all-inclusive, with your own cabin. Send an inquiry with your volunteering dates.
+        </p>
+      </div>
+      <LinkButton href="/expo-2027#inquiry" variant="secondary" className="shrink-0">
+        See the volunteer offer <ArrowRight size={16} />
+      </LinkButton>
+    </div>
   );
 }

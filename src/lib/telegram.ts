@@ -77,6 +77,44 @@ export function formatCompanyInquiry(payload: {
     .join("\n");
 }
 
+const VOLUNTEER_STATUS_LABEL: Record<string, string> = {
+  selected: "Izabran/a za volontera",
+  applied: "Prijavio/la se, čeka odgovor",
+  planning: "Planira da se prijavi",
+};
+
+export function formatExpoVolunteerInquiry(payload: {
+  name?: unknown;
+  email?: unknown;
+  phone?: unknown;
+  country?: unknown;
+  arrivalDate?: unknown;
+  departureDate?: unknown;
+  volunteerStatus?: unknown;
+  note?: unknown;
+  locale?: unknown;
+}) {
+  const line = (label: string, value: unknown) =>
+    value ? `${label}: ${escapeHtml(String(value))}` : null;
+
+  return [
+    "<b>Novi upit — EXPO 2027 volonter</b>",
+    line("Ime i prezime", payload.name),
+    line("Email", payload.email),
+    line("Telefon/WhatsApp", payload.phone),
+    line("Dolazi iz", payload.country),
+    line("Useljenje", payload.arrivalDate),
+    line("Iseljenje", payload.departureDate),
+    line("Status", VOLUNTEER_STATUS_LABEL[String(payload.volunteerStatus)] ?? payload.volunteerStatus),
+    line("Napomena", payload.note),
+    line("Jezik stranice", payload.locale),
+    "",
+    "Ponuda: 225 € mesečno (10% popusta) uz potvrdu volontiranja.",
+  ]
+    .filter((l) => l !== null)
+    .join("\n");
+}
+
 /**
  * Stay-cycle reminder — deliberately excludes passport/identification data,
  * only names/dates/status needed to act on it. See residence/reminders.ts.

@@ -226,6 +226,12 @@ export const sr = {
     whatsappUs: "Pošaljite WhatsApp poruku",
     availabilityLabel: "Trenutno slobodno mesta",
   },
+  expoPromo: {
+    eyebrow: "EXPO 2027",
+    title: "Volontiraš na EXPO 2027? 10% popusta na smeštaj",
+    text: "Potvrđeni EXPO 2027 volonteri plaćaju 225 € mesečno umesto 250 €, sve uključeno.",
+    cta: "Pogledaj ponudu",
+  },
   companies: {
     eyebrow: "Za firme",
     title: "Smeštaj za zaposlene i projektne timove",
@@ -572,6 +578,12 @@ export const en: Dictionary = {
     whatsappUs: "Send a WhatsApp message",
     availabilityLabel: "Currently available spots",
   },
+  expoPromo: {
+    eyebrow: "EXPO 2027",
+    title: "Volunteering at EXPO 2027? 10% off your stay",
+    text: "Confirmed EXPO 2027 volunteers pay €225 a month instead of €250, all-inclusive.",
+    cta: "See the offer",
+  },
   companies: {
     eyebrow: "For companies",
     title: "Housing for employees and project teams",
@@ -915,6 +927,12 @@ export const ru: Dictionary = {
     callUs: "Позвоните нам",
     whatsappUs: "Напишите нам в WhatsApp",
     availabilityLabel: "Сейчас свободно мест",
+  },
+  expoPromo: {
+    eyebrow: "EXPO 2027",
+    title: "Волонтёр EXPO 2027? Скидка 10% на жильё",
+    text: "Подтверждённые волонтёры EXPO 2027 платят 225 € в месяц вместо 250 €, всё включено.",
+    cta: "Смотреть предложение",
   },
   companies: {
     eyebrow: "Для компаний",

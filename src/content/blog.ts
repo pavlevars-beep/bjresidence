@@ -16,6 +16,7 @@ export type BlogSection =
   | { type: "relatedPost"; slug: string }
   | { type: "cta" }
   | { type: "companyCta" }
+  | { type: "expoCta" }
   | { type: "sources"; items: string[] };
 
 export interface BlogPost {
@@ -34,6 +35,138 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "expo-2027-volunteer-accommodation-belgrade",
+    seoTitle: "EXPO 2027 Volunteer Accommodation in Belgrade | 10% Off at BJ Residence",
+    title: "Accommodation for EXPO 2027 Volunteers in Belgrade: What to Know Before You Arrive",
+    description:
+      "Volunteering at EXPO 2027 in Belgrade? What the Expo Playmakers programme asks of you, why housing is on you, how to plan the commute to Surčin, and a 10% volunteer discount at BJ Residence.",
+    excerpt:
+      "Thousands of people are applying to volunteer at EXPO 2027 — and as far as official announcements go, housing isn't part of the deal. Here's how to plan your stay in Belgrade, plus our volunteer offer: €225 a month instead of €250.",
+    category: "EXPO 2027",
+    coverImage: "/images/gallery/kabina2.webp",
+    publishedAt: "2026-12-05",
+    updatedAt: "2026-12-05",
+    readingTime: "6 min read",
+    sections: [
+      {
+        type: "p",
+        text:
+          "From 15 May to 15 August 2027, Belgrade hosts EXPO 2027 — a specialised world exposition running for 93 days under the theme \"Play for Humanity: Sport and Music for All\". Behind the pavilions and concerts sits one of the largest volunteer programmes Serbia has ever run. If you're one of the people applying to be part of it, there's a practical question that tends to come up late: where are you actually going to live for those weeks?",
+      },
+
+      { type: "h2", text: "The Expo Playmakers Programme in Brief" },
+      {
+        type: "p",
+        text:
+          "EXPO 2027's volunteers are called Expo Playmakers. Applications opened on 15 May 2026, with organisers looking for around 20,000 volunteers, and by November 2026 more than 19,000 people from Serbia and over 150 other countries had applied. The most intensive phase of selection and training runs from September 2026 to April 2027.",
+      },
+      {
+        type: "ul",
+        items: [
+          "You need to be at least 18 years old by 15 April 2027",
+          "You need to commit to at least 15 days of volunteering during the Expo",
+          "The programme is open to volunteers from outside Serbia as well",
+          "Roles range from visitor and delegation services to logistics, event operations and support for international teams",
+        ],
+      },
+
+      { type: "h2", text: "Is Accommodation Included for Volunteers?" },
+      {
+        type: "p",
+        text:
+          "Based on the official announcements we've seen, no. The volunteer programme materials describe the roles, training and commitment, but they don't mention housing support — and independent guides to the programme have pointed out the same gap. If you don't already live in Belgrade, it's safest to assume your accommodation is your own responsibility, and to check your specific volunteer terms with the organiser rather than rely on this page or any other unofficial source.",
+      },
+      {
+        type: "p",
+        text:
+          "That matters because the summer of 2027 will be a busy one. The city is preparing for millions of Expo visitors on top of its usual tourist season, and short-term rentals near the most convenient areas are likely to price accordingly. A stay of several weeks paid at nightly or weekly rates adds up quickly.",
+      },
+
+      { type: "h2", text: "Planning the Commute to the EXPO Site" },
+      {
+        type: "p",
+        text:
+          "The EXPO 2027 site is in Surčin, on the western edge of the city right next to Nikola Tesla Airport, beside the new national stadium. It is not in the city centre, and that shapes where it makes sense to stay. Transport plans published so far include dedicated bus lines from different parts of Belgrade and a new rail link running from Zemun Polje through the airport to the Expo site. Routes and start dates have shifted between reports, so treat any timetable you see now as provisional and check the official EXPO 2027 website closer to your start date.",
+      },
+      {
+        type: "p",
+        text:
+          "When you compare accommodation, look at the whole journey rather than the distance on a map: how far it is to a line that serves the Expo, how often it runs at the hours your shifts start and end, and whether you'll be coming home late at night.",
+      },
+
+      { type: "h2", text: "What Volunteers Should Look For in a Place to Stay" },
+      {
+        type: "ul",
+        items: [
+          "A monthly price, not a nightly one — a 15-day to three-month stay is far cheaper on monthly terms",
+          "Utilities and internet included, so there are no surprise bills at the end of your stay",
+          "Your own private sleeping space — after long shifts, a shared dorm is hard to rest in",
+          "Flexible move-in dates, since volunteer schedules are often confirmed late",
+          "Registration of your stay handled by the host — foreign nationals must have their address registered with the police in Serbia",
+          "Quiet house rules, so you can sleep whatever shift pattern you're on",
+        ],
+      },
+
+      { type: "h2", text: "Our Offer for EXPO 2027 Volunteers: 10% Off" },
+      {
+        type: "p",
+        text:
+          "BJ Residence is a small place in the Braće Jerković neighbourhood of Belgrade with four private sleeping cabins, a shared kitchen, bathroom and living room. Our regular price is €250 a month with utilities, internet and cleaning of the shared areas included. For confirmed EXPO 2027 volunteers, it's €225 a month — 10% off.",
+      },
+      {
+        type: "table",
+        headers: ["", "Regular", "EXPO 2027 volunteers"],
+        rows: [
+          ["Monthly price", "€250", "€225"],
+          ["Utilities and internet", "Included", "Included"],
+          ["Private sleeping cabin", "Yes", "Yes"],
+          ["Registration of your stay", "Handled by us", "Handled by us"],
+        ],
+        note: "To get the volunteer price, show your Expo Playmakers confirmation when you move in.",
+      },
+      {
+        type: "p",
+        text:
+          "We'd rather be upfront about the trade-off: Braće Jerković is on the opposite side of the city from Surčin, so the commute to the Expo will be longer than from Novi Beograd or Zemun. What you get in return is a quiet, residential base at a predictable monthly price — and once the final Expo transport lines are published, we'll help you work out the quickest route for your shifts.",
+      },
+      { type: "expoCta" },
+
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Can I send an inquiry before my volunteer place is confirmed?",
+            a: "Yes. Sending an inquiry is free and doesn't commit you to anything — it just lets us know your dates early. The volunteer price applies once you show your confirmation.",
+          },
+          {
+            q: "How long can I stay?",
+            a: "Stays are monthly. Tell us your expected volunteering period in the inquiry and we'll confirm what's available for those dates.",
+          },
+          {
+            q: "Is the EXPO site within walking distance?",
+            a: "No. The site is in Surčin, near the airport, and BJ Residence is in Braće Jerković on the other side of the city. Plan on using public transport or the dedicated Expo lines once they're published.",
+          },
+          {
+            q: "Do you register my stay with the police?",
+            a: "Yes. We handle the registration of your stay as standard, as we do for every guest.",
+          },
+        ],
+      },
+      { type: "relatedPost", slug: "monthly-accommodation-belgrade" },
+      { type: "relatedPost", slug: "accommodation-prices-belgrade-2026" },
+      {
+        type: "sources",
+        items: [
+          "EXPO 2027 Belgrade — About Expo 2027 (expobelgrade2027.org)",
+          "EXPO 2027 Belgrade — Applications open for Serbia's largest-ever volunteer programme (expobelgrade2027.org)",
+          "More than 19,000 applications to volunteer at Expo 2027 Belgrade, press release, 9 November 2026",
+          "N1 — Za EXPO 2027 biće uvedeno sedam novih linija javnog prevoza",
+          "Expo 2027 (Belgrade, Serbia) — Wikipedia",
+        ],
+      },
+    ],
+  },
   {
     slug: "fully-booked-waiting-list-belgrade",
     seoTitle: "BJ Residence Is Fully Booked | Join the Waiting List",
